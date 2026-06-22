@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <style>
+    /* =========================
+       GLOBAL STYLES
+    ========================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* =========================
+       HEADER & NAVIGATION
+    ========================== */
+    header {
+      background: #222;
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: white;
+      padding: 8px 12px;
+      transition: 0.3s;
+      border-radius: 5px;
+    }
+
+    /* Hover Effects */
+    .nav-links li a:hover {
+      background: #d44e00;
+      color: black;
+    }
+
+    /* =========================
+       HERO SECTION
+    ========================== */
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to right, #00bcd4, #2196f3);
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #2196f3;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #222;
+      color: white;
+    }
+
+    /* =========================
+       ABOUT SECTION
+    ========================== */
+    section {
+      padding: 60px 20px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2196f3;
+    }
+
+    .about {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* =========================
+       SKILLS SECTION
+    ========================== */
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 20px;
+      width: 200px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: scale(1.05);
+      background: #2196f3;
+      color: white;
+    }
+
+    /* =========================
+       PROJECTS SECTION
+    ========================== */
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card {
+      background: white;
+      width: 300px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* =========================
+       CONTACT SECTION
+    ========================== */
+    .contact {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================== */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .hero-content h1 {
+        font-size: 35px;
+      }
+
+      .hero-content p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =========================
+       HERO SECTION
+  ========================== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to My Portfolio</h1>
+      <p>Frontend Developer | HTML | CSS | JavaScript</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+  </section>
+
+  <!-- =========================
+       ABOUT SECTION
+  ========================== -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+
+      <div class="about">
+        <p>
+          Hello! I am a passionate web developer learning
+          HTML5, CSS3, Flexbox, and JavaScript fundamentals.
+          I enjoy building responsive and interactive websites.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       SKILLS SECTION
+  ========================== -->
+  <section id="skills">
+    <div class="container">
+      <h2>My Skills</h2>
+
+      <!-- Skills added dynamically using JavaScript -->
+      <div class="skills-container" id="skillsContainer"></div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PROJECTS SECTION
+  ========================== -->
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+
+      <div class="projects">
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio built using
+            HTML, CSS, Flexbox, and JavaScript.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Landing Page</h3>
+          <p>
+            A modern landing page with hover effects
+            and responsive layout design.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>JavaScript App</h3>
+          <p>
+            A simple dynamic application using JavaScript
+            loops and functions.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CONTACT SECTION
+  ========================== -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+
+      <div class="contact">
+        <p>Email: example@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer>
+    <p>© 2026 My Portfolio | All Rights Reserved</p>
+  </footer>
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+  <script>
+
+    // Array of skills
+    const skills = [
+      "HTML5",
+      "CSS3",
+      "Flexbox",
+      "JavaScript",
+      "Responsive Design",
+      "UI/UX Basics"
+    ];
+
+    // Function to display skills dynamically
+    function displaySkills() {
+
+      const skillsContainer =
+        document.getElementById("skillsContainer");
+
+      // Loop through skills array
+      for (let i = 0; i < skills.length; i++) {
+
+        // Create skill box
+        const skillBox = document.createElement("div");
+
+        skillBox.classList.add("skill-box");
+
+        // Add skill text
+        skillBox.innerHTML = `<h3>${skills[i]}</h3>`;
+
+        // Append to container
+        skillsContainer.appendChild(skillBox);
+      }
+    }
+
+    // Call function
+    displaySkills();
+
+  </script>
+
+</body>
+</html>
